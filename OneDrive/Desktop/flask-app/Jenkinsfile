@@ -2,7 +2,7 @@ pipeline {
   agent any
 
   environment {
-    DOCKER_HUB_REPO = 'vyshnavi525/flask-app'
+    DOCKER_HUB_REPO = 'nandini016/flask-app'
     IMAGE_TAG = "v${BUILD_NUMBER}"
   }
 
